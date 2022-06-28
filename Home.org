@@ -8,6 +8,6 @@
 5. The SAP oracle system being used in this process should be an AWS EC2 instance
 6. The S3 bucket created in step 2 should be in the same region of oracle database(s) for performance reasons
 
-*Please see attached white paper (SAP Oracle Database Backup to S3 - setup guide.pdf) in code section for more details on installation procedure*
+*Please see [[https://github.com/rchiguru-aws/oracleS3backup/blob/main/SAP%20Oracle%20Database%20Backup%20to%20S3%20-%20setup%20guide.pdf][white paper]] in code section for more details on installation procedure*
 
 
