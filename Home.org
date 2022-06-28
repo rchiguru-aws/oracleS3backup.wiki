@@ -1,13 +1,13 @@
                                        *SAP Oracle Database Backup to S3 – Setup Guide*
 
 *Pre-requisites:*
-• Create an AMI before installing the agent
-• brtools should be already installed and working on source server
-• The server should be able to connect to S3 service, preferably through VPC end-point
-• Install and configure AWS CLI on source EC2 instance
-• The SAP oracle system being used in this process should be an AWS EC2 instance
-• The S3 bucket created in step 2 should be in the same region of oracle database(s) for performance reasons
+* Create an AMI before installing the agent
+* brtools should be already installed and working on source server
+* The server should be able to connect to S3 service, preferably through VPC end-point
+* Install and configure AWS CLI on source EC2 instance
+* The SAP oracle system being used in this process should be an AWS EC2 instance
+* The S3 bucket created in step 2 should be in the same region of oracle database(s) for performance reasons
 
 *Please see below attached white paper for more details on installation procedure*
-[SAP Oracle Database Backup to S3 - setup guide.pdf](https://github.com/rchiguru-aws/oracleS3backup/files/9004155/SAP.Oracle.Database.Backup.to.S3.-.setup.guide.pdf)
+
 
