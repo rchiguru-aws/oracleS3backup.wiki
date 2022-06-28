@@ -8,6 +8,6 @@
 5. The SAP oracle system being used in this process should be an AWS EC2 instance
 6. The S3 bucket created in step 2 should be in the same region of oracle database(s) for performance reasons
 
-*Please see below attached white paper for more details on installation procedure*
+*Please see attached white paper for more details on installation procedure*
 
 
